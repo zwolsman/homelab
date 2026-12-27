@@ -14,7 +14,7 @@ spec:
       restartPolicy: OnFailure
       containers:
         - name: provisioner
-          image: postgres:18-alpine@sha256:b6972e1115a4ff8eba5d7f7d19184926d1e16d7d1136ae1e1a7ebf286da0f015
+          image: postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
           env:
             - name: POSTGRES_PASSWORD
               valueFrom:
